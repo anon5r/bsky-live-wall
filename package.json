@@ -24,7 +24,7 @@
     "@fortawesome/fontawesome-free": "^7.3.1",
     "dotenv": "^16.4.7",
     "fastify": "^5.12.6",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.0",
